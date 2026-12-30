@@ -18,7 +18,7 @@ export const CHANGELOG_ENTRIES = [
       'Streaming responses with conversation history and pinned chats',
       'Study Materials library for summaries, flashcards, quizzes, and saved notes',
       'First-time guided setup wizard for MongoDB, Ollama, and AI model downloads',
-      'Windows x64 desktop installer (145.68 MB)',
+      `Windows x64 desktop installer (${RELEASE_CONFIG.installerSize})`,
     ],
     improvements: [
       'Startup performance improvements for desktop workspace launch',

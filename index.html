@@ -10,27 +10,51 @@
     />
     <meta name="author" content="Shoumil Mandal" />
     <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://documind-local.vercel.app/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://documind-local.vercel.app/" />
     <meta property="og:title" content="DocuMind — Offline AI Study Assistant for Windows" />
     <meta
       property="og:description"
       content="Turn PDFs and screenshots into explanations, summaries, flashcards and practice questions. Powered by AI that runs locally on your computer."
     />
     <meta property="og:site_name" content="DocuMind" />
-    <meta property="og:image" content="/logo-mark-light.png" />
+    <meta property="og:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
 
     <!-- Twitter / Social Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://documind-local.vercel.app/" />
     <meta name="twitter:title" content="DocuMind — Offline AI Study Assistant for Windows" />
     <meta
       name="twitter:description"
       content="Learn anywhere. Stay offline. Study with local AI directly on your Windows computer."
     />
+    <meta name="twitter:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
 
     <link rel="icon" type="image/png" href="/logo-mark-light.png" />
     <link rel="apple-touch-icon" href="/logo-mark-light.png" />
+
+    <!-- Structured Data (verified facts only) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DocuMind",
+        "description": "Offline-first AI-powered desktop study assistant for Windows. Chat with PDFs, understand screenshots, generate summaries, flashcards and practice questions using locally running AI models.",
+        "url": "https://documind-local.vercel.app/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Windows x64",
+        "softwareVersion": "1.0.0",
+        "downloadUrl": "https://github.com/shoum217-cpu/DocuMind/releases/download/v1.0.0/DocuMind-Setup.exe",
+        "author": {
+          "@type": "Person",
+          "name": "Shoumil Mandal",
+          "url": "https://itsmeshoum.vercel.app/"
+        }
+      }
+    </script>
 
     <!-- Apply saved theme before first paint to prevent white flash -->
     <script>

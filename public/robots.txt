@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://documind-local.vercel.app/sitemap.xml

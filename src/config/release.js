@@ -8,11 +8,11 @@
 export const RELEASE_CONFIG = {
   appName: 'DocuMind',
   tagline: 'Learn anywhere. Stay offline.',
-  siteUrl: null, // Set to verified production HTTPS origin when deployed (no trailing slash)
+  siteUrl: 'https://documind-local.vercel.app',
   version: '1.0.0',
   platform: 'Windows x64',
   installerFilename: 'DocuMind-Setup.exe',
-  installerSize: '145.68 MB',
+  installerSize: '145.68 MiB',
   installerUrl:
     'https://github.com/shoum217-cpu/DocuMind/releases/download/v1.0.0/DocuMind-Setup.exe',
   releaseUrl: 'https://github.com/shoum217-cpu/DocuMind/releases/tag/v1.0.0',

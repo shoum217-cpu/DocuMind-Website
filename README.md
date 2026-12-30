@@ -38,7 +38,7 @@ The production bundle is generated in `dist/`.
 
 Download links, SHA256 checksum, file size, and version metadata are centralized in [`src/config/release.js`](src/config/release.js).
 
-Current release: **Windows x64 · v1.0.0 · 145.68 MB** (`DocuMind-Setup.exe`).
+Current release: **Windows x64 · v1.0.0 · 145.68 MiB** (`DocuMind-Setup.exe`).
 
 To publish a future release, update only `version`, `installerFilename`, `installerSize`, `installerUrl`, `releaseUrl`, and `sha256` inside `src/config/release.js`.
 
