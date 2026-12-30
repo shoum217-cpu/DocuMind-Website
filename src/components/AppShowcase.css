@@ -1,0 +1,397 @@
+.appshowcase {
+  padding-bottom: var(--section-gap);
+}
+
+.appshowcase__header {
+  max-width: 56ch;
+}
+
+.appshowcase__topbar {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.appshowcase__tablist-wrap {
+  overflow-x: auto;
+  max-width: 100%;
+  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.appshowcase__tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  transition: background-color 300ms var(--ease-out), border-color 300ms var(--ease-out);
+}
+
+.appshowcase__tab {
+  position: relative;
+  min-height: 36px;
+  padding: 0.45rem 1rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: color 180ms var(--ease-out);
+}
+
+.appshowcase__tab:hover {
+  color: var(--text-primary);
+}
+
+.appshowcase__tab.is-active {
+  color: var(--text-button-primary);
+}
+
+.appshowcase__tab-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-button-primary);
+  z-index: 0;
+}
+
+.appshowcase__tab-label {
+  position: relative;
+  z-index: 1;
+}
+
+.appshowcase__play-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition:
+    background-color 200ms var(--ease-out),
+    border-color 200ms var(--ease-out),
+    color 200ms var(--ease-out);
+}
+
+.appshowcase__play-toggle:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.appshowcase__shell {
+  margin-top: 1.15rem;
+  padding: clamp(0.85rem, 2.2vw, 1.5rem);
+  border-radius: var(--radius-xl);
+  background: var(--showcase-surface);
+  border: 1px solid var(--border-subtle);
+  transition: background 320ms var(--ease-out), border-color 320ms var(--ease-out);
+}
+
+.appshowcase__frame {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #0b0b0c;
+  box-shadow: var(--shadow-screenshot);
+}
+
+.appshowcase__viewport {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  border: 0;
+  background-color: #0b0b0c;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.appshowcase__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.appshowcase__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background-color: rgba(14, 14, 15, 0.72);
+  color: #ffffff;
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  transition:
+    opacity 200ms var(--ease-out),
+    background-color 180ms var(--ease-out),
+    transform 180ms var(--ease-out);
+}
+
+.appshowcase__arrow--prev {
+  left: 14px;
+}
+
+.appshowcase__arrow--next {
+  right: 14px;
+}
+
+.appshowcase__frame:hover .appshowcase__arrow,
+.appshowcase__frame:focus-within .appshowcase__arrow {
+  opacity: 1;
+}
+
+.appshowcase__arrow:hover {
+  background-color: rgba(28, 28, 30, 0.92);
+}
+
+.appshowcase__zoom-hint {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(17, 17, 17, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f3f3f3;
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 180ms var(--ease-out),
+    transform 180ms var(--ease-out);
+  pointer-events: none;
+}
+
+.appshowcase__viewport:hover .appshowcase__zoom-hint,
+.appshowcase__viewport:focus-visible .appshowcase__zoom-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Progress bar indicators */
+.appshowcase__progress {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.appshowcase__dot {
+  position: relative;
+  height: 4px;
+  width: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background-color: var(--border-strong);
+  overflow: hidden;
+  transition: width 280ms var(--ease-out), background-color 220ms var(--ease-out);
+}
+
+.appshowcase__dot.is-active {
+  width: 48px;
+  background-color: var(--border-subtle);
+}
+
+.appshowcase__dot-fill {
+  position: absolute;
+  inset: 0;
+  background-color: var(--text-primary);
+  transform-origin: left center;
+  transform: scaleX(1);
+}
+
+.appshowcase__dot-fill.is-running {
+  transform: scaleX(0);
+  animation-name: slideProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.appshowcase__footer {
+  margin-top: 0.85rem;
+  padding-inline: 0.25rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.appshowcase__caption {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.appshowcase__counter {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Lightbox modal */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: rgba(10, 10, 11, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.lightbox__content {
+  width: 100%;
+  max-width: 1180px;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background-color: #121213;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.lightbox__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-inline: 0.25rem;
+}
+
+.lightbox__title {
+  font-size: 0.9375rem;
+  font-weight: 550;
+  color: #ffffff;
+}
+
+.lightbox__controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.lightbox__counter {
+  min-width: 2.5rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: #a1a1a1;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox__icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  transition: background-color 160ms var(--ease-out);
+}
+
+.lightbox__icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.lightbox__close {
+  margin-left: 0.25rem;
+}
+
+.lightbox__stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #09090a;
+  border-radius: 10px;
+  overflow: hidden;
+  max-height: 74vh;
+}
+
+.lightbox__img {
+  width: 100%;
+  height: auto;
+  max-height: 74vh;
+  object-fit: contain;
+}
+
+.lightbox__caption {
+  margin: 0;
+  padding-inline: 0.25rem;
+  font-size: 0.85rem;
+  color: #a8a8a8;
+}
+
+@media (max-width: 640px) {
+  .appshowcase__arrow {
+    opacity: 0.9;
+    width: 32px;
+    height: 32px;
+  }
+
+  .appshowcase__zoom-hint {
+    opacity: 1;
+    transform: none;
+    padding: 0.32rem 0.65rem;
+    font-size: 0.7rem;
+  }
+
+  .appshowcase__footer {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appshowcase__dot-fill.is-running {
+    animation: none;
+    transform: scaleX(1);
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "documind-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official product marketing website for DocuMind — offline AI-powered desktop study assistant for Windows.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.16.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "vite": "^6.3.5"
+  }
+}

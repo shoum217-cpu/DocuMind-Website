@@ -1,0 +1,118 @@
+.secondary-page {
+  padding-block: clamp(3rem, 6vw, 5rem) var(--section-gap);
+  min-height: 70vh;
+}
+
+.secondary-page__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  transition: color 160ms var(--ease-out);
+}
+
+.secondary-page__back:hover {
+  color: var(--text-primary);
+}
+
+.secondary-page__header {
+  max-width: 62ch;
+}
+
+.secondary-page__title {
+  margin: 0;
+  font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+  font-weight: 560;
+  line-height: 1.1;
+  letter-spacing: -0.032em;
+  color: var(--text-primary);
+}
+
+.secondary-page__lead {
+  margin: 1rem 0 0;
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.secondary-page__body {
+  margin-top: 2.75rem;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.secondary-card {
+  padding: clamp(1.35rem, 2.8vw, 2rem);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+.secondary-card__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.secondary-card__title {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.secondary-card__badge {
+  font-size: 0.75rem;
+  font-weight: 550;
+  color: var(--text-primary);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 0.22rem 0.7rem;
+}
+
+.secondary-card__subtitle {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.secondary-card__group {
+  margin-top: 1.25rem;
+}
+
+.secondary-card__group h3 {
+  margin: 0 0 0.55rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.secondary-card__list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+.secondary-note {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
