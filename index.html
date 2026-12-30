@@ -1,43 +1,39 @@
 <!doctype html>
 <html lang="en" data-theme="light">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DocuMind — Offline AI Study Assistant for Windows</title>
-    <meta
-      name="description"
-      content="Learn anywhere. Stay offline. Turn PDFs and screenshots into explanations, summaries, flashcards and practice questions with AI that runs locally on your Windows computer."
-    />
-    <meta name="author" content="Shoumil Mandal" />
-    <meta name="theme-color" content="#ffffff" />
-    <link rel="canonical" href="https://documind-local.vercel.app/" />
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://documind-local.vercel.app/" />
-    <meta property="og:title" content="DocuMind — Offline AI Study Assistant for Windows" />
-    <meta
-      property="og:description"
-      content="Turn PDFs and screenshots into explanations, summaries, flashcards and practice questions. Powered by AI that runs locally on your computer."
-    />
-    <meta property="og:site_name" content="DocuMind" />
-    <meta property="og:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
+<head>
+  <meta name="google-site-verification" content="UAT7cuaAsKPti3SIQV0s5ufFjo_1QW1UPrGFKx6zUFk" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocuMind — Offline AI Study Assistant for Windows</title>
+  <meta name="description"
+    content="Learn anywhere. Stay offline. Turn PDFs and screenshots into explanations, summaries, flashcards and practice questions with AI that runs locally on your Windows computer." />
+  <meta name="author" content="Shoumil Mandal" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://documind-local.vercel.app/" />
 
-    <!-- Twitter / Social Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://documind-local.vercel.app/" />
-    <meta name="twitter:title" content="DocuMind — Offline AI Study Assistant for Windows" />
-    <meta
-      name="twitter:description"
-      content="Learn anywhere. Stay offline. Study with local AI directly on your Windows computer."
-    />
-    <meta name="twitter:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://documind-local.vercel.app/" />
+  <meta property="og:title" content="DocuMind — Offline AI Study Assistant for Windows" />
+  <meta property="og:description"
+    content="Turn PDFs and screenshots into explanations, summaries, flashcards and practice questions. Powered by AI that runs locally on your computer." />
+  <meta property="og:site_name" content="DocuMind" />
+  <meta property="og:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
 
-    <link rel="icon" type="image/png" href="/logo-mark-light.png" />
-    <link rel="apple-touch-icon" href="/logo-mark-light.png" />
+  <!-- Twitter / Social Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://documind-local.vercel.app/" />
+  <meta name="twitter:title" content="DocuMind — Offline AI Study Assistant for Windows" />
+  <meta name="twitter:description"
+    content="Learn anywhere. Stay offline. Study with local AI directly on your Windows computer." />
+  <meta name="twitter:image" content="https://documind-local.vercel.app/logo-mark-light.png" />
 
-    <!-- Structured Data (verified facts only) -->
-    <script type="application/ld+json">
+  <link rel="icon" type="image/png" href="/logo-mark-light.png" />
+  <link rel="apple-touch-icon" href="/logo-mark-light.png" />
+
+  <!-- Structured Data (verified facts only) -->
+  <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -56,25 +52,27 @@
       }
     </script>
 
-    <!-- Apply saved theme before first paint to prevent white flash -->
-    <script>
-      (function () {
-        try {
-          var saved = localStorage.getItem('documind-theme');
-          var theme = saved === 'dark' ? 'dark' : 'light';
-          document.documentElement.setAttribute('data-theme', theme);
-          var meta = document.querySelector('meta[name="theme-color"]');
-          if (meta) {
-            meta.setAttribute('content', theme === 'dark' ? '#0a0a0a' : '#ffffff');
-          }
-        } catch (e) {
-          document.documentElement.setAttribute('data-theme', 'light');
+  <!-- Apply saved theme before first paint to prevent white flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('documind-theme');
+        var theme = saved === 'dark' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) {
+          meta.setAttribute('content', theme === 'dark' ? '#0a0a0a' : '#ffffff');
         }
-      })();
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>
